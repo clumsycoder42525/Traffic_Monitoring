@@ -116,9 +116,6 @@ const App: React.FC = () => {
             >
               <AlertCircle size={20} /> System Alerts
             </button>
-            <button className="nav-link">
-              <Globe size={20} /> Global Nodes
-            </button>
           </div>
           
           <div className="sidebar-footer glass-card">
@@ -215,6 +212,66 @@ const App: React.FC = () => {
                   <p>Interactive neural node mapping and flow heatmaps</p>
                 </header>
                 <TrafficMap />
+              </motion.div>
+            )}
+
+            {activeTab === 'alerts' && (
+              <motion.div 
+                key="alerts"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -20 }}
+                transition={{ duration: 0.4 }}
+              >
+                <header className="page-header">
+                  <h1>System Alerts</h1>
+                  <p>Critical network events and AI diagnostic reports</p>
+                </header>
+                
+                <div className="alerts-container glass-card">
+                   <div className="alerts-header">
+                      <h3>Active Incident Log</h3>
+                      <button className="btn-secondary">Clear All</button>
+                   </div>
+                   <div className="alerts-content">
+                      {[
+                        { title: 'Congestion Anomaly', loc: 'North Expressway', time: 'Just now', level: 'danger' },
+                        { title: 'Detector Latency', loc: 'Node #42', time: '12 mins ago', level: 'warning' },
+                        { title: 'Optimization Peak', loc: 'Signal Sync', time: '45 mins ago', level: 'success' },
+                        { title: 'Power Fluctuating', loc: 'Substation B', time: '1 hour ago', level: 'warning' },
+                        { title: 'Data Packet Loss', loc: 'API Gateway', time: '2 hours ago', level: 'danger' }
+                      ].map((alert, i) => (
+                        <div key={i} className="alert-row">
+                           <span className={`alert-indicator ${alert.level}`}></span>
+                           <div className="alert-info">
+                              <p className="alert-name">{alert.title}</p>
+                              <p className="alert-meta">{alert.loc} • {alert.time}</p>
+                           </div>
+                           <button className="btn-icon-small">Resolve</button>
+                        </div>
+                      ))}
+                   </div>
+                </div>
+
+                <style>{`
+                  .alerts-container { padding: 2rem; }
+                  .alerts-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+                  .alert-row { 
+                    display: flex; 
+                    align-items: center; 
+                    gap: 1.5rem; 
+                    padding: 1.5rem 0; 
+                    border-bottom: 1px solid var(--border-color);
+                  }
+                  .alert-row:last-child { border-bottom: none; }
+                  .alert-indicator { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+                  .alert-indicator.danger { background: var(--danger); box-shadow: 0 0 10px var(--danger); }
+                  .alert-indicator.warning { background: var(--warning); box-shadow: 0 0 10px var(--warning); }
+                  .alert-indicator.success { background: var(--success); box-shadow: 0 0 10px var(--success); }
+                  .alert-name { font-weight: 700; font-size: 1.1rem; margin-bottom: 0.2rem; }
+                  .alert-meta { font-size: 0.85rem; color: var(--text-secondary); }
+                  .alert-info { flex: 1; }
+                `}</style>
               </motion.div>
             )}
           </AnimatePresence>
