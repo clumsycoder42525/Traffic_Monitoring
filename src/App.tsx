@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Activity, Map as MapIcon, BarChart3, AlertCircle, Menu, X, Users, Zap, Globe, Shield, Radio } from 'lucide-react';
+import { Activity, Map as MapIcon, BarChart3, AlertCircle, Menu, X, Users, Zap, Shield, Radio } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import LiveMonitor from './components/LiveMonitor';
 import TrafficStats from './components/TrafficStats';
