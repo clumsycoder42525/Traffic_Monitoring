@@ -7,7 +7,6 @@ import {
   LineElement,
   Title,
   Tooltip,
-  AreaElement,
   Legend,
   Filler
 } from 'chart.js';

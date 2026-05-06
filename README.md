@@ -1,17 +1,17 @@
-# Lumina Traffic AI 🚦🤖
+# Gati-Path AI 🚦🤖
 
-**Lumina Traffic AI** is a premium, real-time traffic monitoring and analytics platform powered by Computer Vision. Designed for smart cities, this dashboard provides live vehicle detection, temporal flow analysis, and geospatial traffic mapping.
+**Gati-Path AI** is a premium, real-time traffic monitoring and analytics platform powered by Computer Vision. Designed for smart cities, this dashboard provides live vehicle detection, temporal flow analysis, and geospatial traffic mapping.
 
-![Premium UI Dashboard](https://img.shields.io/badge/UI-Premium_Glassmorphism-blueviolet)
+![Premium UI Dashboard](https://img.shields.io/badge/UI-Premium_High--Fidelity-blueviolet)
 ![AI Powered](https://img.shields.io/badge/AI-TensorFlow.js-brightgreen)
 ![React](https://img.shields.io/badge/Framework-React_18-cyan)
 
 ## ✨ Features
 
 - **🧠 Real-time AI Detection**: Leverages TensorFlow.js and COCO-SSD models to detect cars, trucks, buses, and motorcycles directly in the browser.
-- **📊 Intelligence Hub**: Dynamic charts and metrics showing vehicle flow rate, commuter load, and system health.
-- **🗺️ Geospatial Mapping**: Interactive dark-themed map with traffic hotspots and camera node tracking.
-- **💎 Premium UX**: Sleek glassmorphism design, smooth Framer Motion animations, and responsive layout.
+- **📊 Neural Dashboard**: Dynamic charts and metrics showing vehicle flow rate, commuter pulse, and system health.
+- **🗺️ Geospatial Matrix**: Interactive dark-themed map with live-simulated traffic nodes and flow heatmaps.
+- **💎 High-Fidelity UX**: Sophisticated glassmorphism design, Outfit typography, and advanced Framer Motion animations.
 - **⚡ Performance**: Built with Vite for ultra-fast load times and optimized client-side processing.
 
 ## 🛠️ Technology Stack
@@ -27,7 +27,7 @@
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/lumina-traffic-ai.git
+   git clone https://github.com/your-username/gati-path-ai.git
    ```
 
 2. **Install dependencies**:
