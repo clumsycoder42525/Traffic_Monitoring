@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gati-Path AI 🚦🤖
 
 **Gati-Path AI** is a premium, real-time traffic monitoring and analytics platform powered by Computer Vision. Designed for smart cities, this dashboard provides live vehicle detection, temporal flow analysis, and geospatial traffic mapping.
@@ -52,3 +53,6 @@
 ---
 
 Developed with ❤️ for the future of urban mobility.
+=======
+# Traffic_Monitoring
+>>>>>>> aa65f3887e0c09291f8b9324add9358f4f3d33f5
